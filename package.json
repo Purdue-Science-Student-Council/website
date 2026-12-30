@@ -17,7 +17,7 @@
   },
   "homepage": "https://github.com/Purdue-Science-Student-Council/website#readme",
   "dependencies": {
-    "firebase": "^12.8.0",
+    "firebase": "^13.5.1",
     "normalize-scss": "^7.0.1",
     "sass": "^1.69.5"
   }
